@@ -1,0 +1,26 @@
+[
+    {
+        "title": "Python Basics",
+        "author": "John",
+        "book_id": 101,
+        "is_available": false
+    },
+    {
+        "title": "Python Advanced",
+        "author": "David",
+        "book_id": 104,
+        "is_available": true
+    },
+    {
+        "title": "HTML Basics",
+        "author": "Alex",
+        "book_id": 103,
+        "is_available": true
+    },
+    {
+        "title": "java ",
+        "author": "wo",
+        "book_id": 105,
+        "is_available": true
+    }
+]
